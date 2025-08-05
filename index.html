@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>YouTube</title>
+</head>
+
+<body>
+    <header
+        class="fixed top-0 right-0 left-0 bg-white z-50 px-4 py-2 flex items-center justify-between border-b border-gray-200">
+        <div class="flex items-center gap-4">
+            <button class="p-2 hover:bg-gray-100 cursor-pointer rounded-full">
+                <i class="ri-menu-fill text-xl"></i>
+            </button>
+            <div class="flex items-center gap-1 cursor-pointer">
+                <i class="ri-youtube-fill text-3xl text-red-600"></i>
+                <span class="text-xl font-semibold">YouTube</span>
+                <span class="text-[10px] text-gray-600 ">BR</span>
+            </div>
+        </div>
+
+        <form class="flex-1 max-w-2xl mx-4 flex">
+            <input type="text" placeholder="Pesquisar" class="flex-1 px-4 py-2 border border-gray-300 rounded-l-full">
+            <button class="px-6 py-4 bg-gray-50 border border-l-0 border-gray-300 rounded-r-full cursor-pointer">
+                <i class="ri-search-line"></i>
+            </button>
+            <button class="ml-2 px-4 py-2 bg-gray-100 rounded-full hover:bg-gray-200 cursor-pointer">
+                <i class="ri-mic-line"></i>
+            </button>
+        </form>
+
+        <div class="flex items-center gap-2">
+            <button class="p-2 hover:bg-gray-100 rounded-l-full cursor-pointer">
+                <i class="ri-video-add-line text-xl"></i>
+            </button>
+            <button class="p-2 hover:bg-gray-100 rounded-r-full cursor-pointer">
+                <i class="ri-notification-3-line text-xl"></i>
+            </button>
+            <button class="ml-2 w-8 h-8 bg-purple-700 rounded-full text-white font-semibold cursor-pointer">
+                A
+            </button>
+        </div>
+    </header>
+
+    <div class="flex pt-14">
+        <aside class="fixed left-0 top-14 w-60 bg-white overflow-y-auto py-6">
+            <nav class="space-y-1">
+                <a href="#" class="flex items-center gap-6 px-6 py-2 bg-gray-100">
+                    <i class="ri-home-4-fill text-xl"></i>
+                    <span class="text-sm font-medium">Início</span>
+                </a>
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-compass-3-line text-xl"></i>
+                    <span class="text-sm font-medium">Explorar</span>
+                </a>
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-play-list-2-line text-xl"></i>
+                    <span class="text-sm font-medium">Inscrições</span>
+                </a>
+
+                <hr class="mx-6 my-3 text-gray-200">
+
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-history-line text-xl"></i>
+                    <span class="text-sm font-medium">Histórico</span>
+                </a>
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-time-line text-xl"></i>
+                    <span class="text-sm font-medium">Assistir mais tarde</span>
+                </a>
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-thumb-up-line text-xl"></i>
+                    <span class="text-sm font-medium">Vídeos marcados</span>
+                </a>
+
+                <hr class="mx-6 my-3 text-gray-200">
+
+                <h3 class="px-6 py-2 text-sm font-medium text-gray-900">Inscrições</h3>
+
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <div class="w-6 h-6 bg-red-500 rounded-full"></div>
+                    <span class="text-sm font-medium">Tech Channel</span>
+                </a>
+
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <div class="w-6 h-6 bg-green-600 rounded-full"></div>
+                    <span class="text-sm font-medium">Adriano</span>
+                </a>
+
+                <a href="#" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <div class="w-6 h-6 bg-yellow-500 rounded-full"></div>
+                    <span class="text-sm font-medium">CastPods</span>
+                </a>
+
+            </nav>
+        </aside>
+
+        <main class="flex-1 ml-60 p-6 min-w-0">
+            <div class="flex gap-3 mb-6 pb-2 max-w-full overflow-x-auto">
+                <button class="px-3 py-1 bg-gray-900 text-white rounded-lg text-sm whitespace-nowrap">Tudo</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Música</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Esportes</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Programação</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Podcasts</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Rockstar Games</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Culinária</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Notícias</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Valorant</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Ao vivo</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Mixes</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">História</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Guitarras Elétricas</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Animação</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Star Wars</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Enviados recentemente</button>
+                <button class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap">Novidades para você</button>
+            </div>
+
+            <div class="grid grid-cols-4 gap-4" id="videos">
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+<script>
+
+    const videos = [
+    {title:"Curso de HTML", channel: "Rodolfo Mori", views: "130mil", time: "Há 2 dias", duration: "10:34"},
+    {title:"Curso Completo de Tailwind CSS - Do Zero ao Avançado", channel: "Tech Channel", views: "530mil", time: "Há 4 meses", duration: "1:40:32"},
+    {title:"Aprenda JavaScript em 1 Hora", channel: "Programador BR", views: "890mil", time: "Há 1 ano", duration: "1:05:12"},
+    {title:"Como usar o Git e GitHub na prática", channel: "Filipe Deschamps", views: "740mil", time: "Há 8 meses", duration: "42:17"},
+    {title:"React JS do Zero ao Avançado", channel: "Dev em Dobro", views: "1,2mi", time: "Há 3 semanas", duration: "2:03:45"},
+    {title:"Curso de Python para Iniciantes", channel: "Curso em Vídeo", views: "2,3mi", time: "Há 2 anos", duration: "3:15:21"},
+    {title:"Aprenda SQL em 30 minutos", channel: "Códigos do Amanhã", views: "340mil", time: "Há 6 meses", duration: "29:45"},
+    {title:"Criando um Portfólio com HTML, CSS e JS", channel: "Gabriel Pato", views: "210mil", time: "Há 1 mês", duration: "48:10"},
+    {title:"Node.js do Zero", channel: "Rocketseat", views: "980mil", time: "Há 10 meses", duration: "1:25:30"},
+    {title:"Next.js: O Futuro do React", channel: "Loiane Groner", views: "430mil", time: "Há 2 semanas", duration: "56:50"},
+    {title:"Como organizar sua vida financeira", channel: "Nath Finanças", views: "780mil", time: "Há 5 meses", duration: "38:22"},
+    {title:"Top 10 Filmes de Ficção Científica", channel: "Cinéfilos em Cena", views: "320mil", time: "Há 3 semanas", duration: "15:07"},
+    {title:"Rotina matinal para mais produtividade", channel: "Viver de Propósito", views: "510mil", time: "Há 1 mês", duration: "21:39"},
+    {title:"Como funciona a mente humana", channel: "Ciência Todo Dia", views: "1,1mi", time: "Há 7 meses", duration: "17:48"},
+    {title:"Treino em casa para perder barriga", channel: "Carol Borba", views: "2,8mi", time: "Há 11 meses", duration: "24:05"},
+    {title:"Aprenda Inglês Dormindo (com áudio e legenda)", channel: "English With Lucy", views: "3,2mi", time: "Há 2 anos", duration: "2:01:10"},
+    {title:"A História do Brasil em 12 minutos", channel: "Se Liga Nessa História", views: "970mil", time: "Há 4 meses", duration: "12:34"},
+    {title:"Como fazer lasanha perfeita", channel: "Tastemade Brasil", views: "410mil", time: "Há 2 semanas", duration: "18:27"},
+    {title:"Meditação guiada para ansiedade", channel: "Yoga Com Propósito", views: "860mil", time: "Há 6 meses", duration: "28:45"},
+    {title:"Teorias da conspiração mais bizarras", channel: "Você Sabia?", views: "1,9mi", time: "Há 1 ano", duration: "22:12"}
+];
+
+    const container = document.getElementById("videos")
+
+    videos.forEach( (video, i) => {
+        const videoCard = document.createElement('div');
+
+        videoCard.className = 'cursor-pointer'
+
+        videoCard.innerHTML = `
+        <div class="relative bg-gray-200 rounded-xl overflow-hidden"> 
+            <img src="https://picsum.photos/320/180?random=${i}" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 right-2 bg-black bg-opacity-80 text-white text-xs px-1 rounded">${video.duration}</span>
+            </div>
+            <div class="flex gap-3 mt-3">
+                <div>
+                    <h3 class="font-medium text-base">${video.title}</h3>    
+                    <p class="text-sm text-gray-600 mt-1">${video.channel}</p>
+                    <p class="text-sm text-gray-600">${video.views}</p>
+                </div>
+            </div>
+        `
+
+        container.appendChild(videoCard)
+    })
+
+</script>
+</html>
